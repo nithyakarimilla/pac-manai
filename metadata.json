@@ -1,0 +1,6 @@
+{
+  "name": "AI Pathfinding Simulation",
+  "description": "A 2D grid-based AI simulation platform demonstrating agent pathfinding and states, featuring a specialized kill animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
